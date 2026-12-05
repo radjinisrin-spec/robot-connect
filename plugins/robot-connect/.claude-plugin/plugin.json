@@ -1,0 +1,7 @@
+{
+  "name": "robot-connect",
+  "version": "1.0.0",
+  "description": "Guide pas à pas pour connecter Claude Code à Autodesk Robot Structural Analysis avec le serveur MCP robot-structural-mcp : installe uv et le serveur, vise la bonne version de Robot, déclare le serveur (lecture seule par défaut) et teste la connexion.",
+  "author": { "name": "NIS" },
+  "keywords": ["robot", "robot-structural-analysis", "structure", "genie-civil", "mcp", "autodesk"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "robot-connect",
+  "description": "Connecter Claude Code à Autodesk Robot Structural Analysis pas à pas",
+  "owner": { "name": "NIS" },
+  "plugins": [
+    {
+      "name": "robot-connect",
+      "source": "./plugins/robot-connect",
+      "description": "Guide pas à pas pour connecter Claude Code à Robot Structural Analysis Professional (Windows) avec le serveur MCP gratuit robot-structural-mcp, même sans connaissances techniques : lecture du modèle et des résultats, écriture sur autorisation."
+    }
+  ]
+}
